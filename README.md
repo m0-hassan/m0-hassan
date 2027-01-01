@@ -2,7 +2,7 @@
 
 <div align="center">
 
-trying to build cool stuff
+build anything.
 
 [m0hassan.xyz](https://m0hassan.xyz)
 
